@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio Website</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo"><span class="accent"><img src="img/ChatGPT_Image_Apr_20__2026__03_23_01_PM-removebg-preview.png" alt="img" width="80px" height="100"></span></div>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#Eductaion" class="nav-link">Eductaion</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+   
+  <section class="hero" id="home">
+    <div class="hero-bg-grid"></div>
+    
+    <div class="hero-content">
+      <!-- <div class="hero-badge">Available for hire</div> -->
+       <div class="my-img">
+        <img src="img/hariharan-removebg-preview.png" alt="">
+      </div>
+      <h1 class="hero-title">
+        <span class="line1">HI!</span>
+        <span class="line2"> I Am M.Hariharan </span>
+        <!-- <span class="line3">&amp; Automation</span>
+        <span class="line4">Engineer</span> -->
+      </h1>
+      <p class="hero-sub">I am a passionate and motivated software developer with a strong interest in building modern, user-friendly applications. I enjoy learning new technologies and continuously improving my skills in programming and problem-solving.</p>
+      
+      <div class="hero-cta">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="#contact" class="btn-ghost">Let's Talk</a>
+      </div>
+      
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-n">HTML</span><span class="stat-l">Structed Webpage</span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="stat-n">CSS</span><span class="stat-l">Design Webpage </span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="stat-n">JAVASCRIPT</span><span class="stat-l">Responsive user Interface</span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="stat-n">Bootstrap</span><span class="stat-l">CSS FrameWork</span>
+        </div>
+        <div class="stat-div"></div>
+         <div class="stat"><span class="stat-n">Python</span><span class="stat-l">Programming Lan</span></div>
+        <div class="stat-div"></div>
+      </div>
+      
+    </div>
+      <!-- <div class="floating-tag t1">Flask</div> -->
+      <!-- <div class="floating-tag t2">MySQL</div> -->
+      <!-- <div class="floating-tag t3">AWS</div> -->
+      <!-- <div class="floating-tag t4">Python 3</div> -->
+  
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container">
+      <!-- <div class="section-label">01 / About</div> -->
+      <div class="about-grid">
+        <div class="about-left">
+          <h2 class="section-title">About   <em>Me</em></h2>
+          <p><span class="abt-me">I’m Hari</span>, an aspiring software developer passionate about building modern, user-friendly applications. I enjoy turning ideas into real projects and continuously improving my skills.
+I have experience in Python, HTML, CSS, and basic JavaScript, along with knowledge of MySQL and GitHub. I focus on writing clean code and creating responsive websites.
+I’m a quick learner who enjoys solving problems and exploring new technologies. </p>
+          <p>My goal is to grow as a developer and contribute to meaningful projects.</p>
+          <div class="about-tags">
+            <span class="tag">Problem Solver</span>
+            <span class="tag">Fast Learner</span>
+            <span class="tag">Project-Driven</span>
+            <span class="tag">Detail Oriented</span>
+          </div>
+        </div>
+        <div class="about-right">
+          <div class="timeline">
+            <div class="tl-item">
+              <div class="tl-dot"></div>
+              <div class="tl-content">
+                <span class="tl-year">2025 →</span>
+                <h4>Python Developer</h4>
+                <p>Building projects using Flask and MySQL, working on automation scripts, and learning cloud technologies like AWS. Focused on improving real-world development skills.  </p>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-dot"></div>
+              <div class="tl-content">
+                <span class="tl-year">2024</span>
+                <h4>Career Growth</h4>
+                <p>Started my journey in software development, learning Python and exploring modern technologies. Built basic projects and strengthened programming fundamental</p>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-dot"></div>
+              <div class="tl-content">
+                <span class="tl-year">Prior</span>
+                <h4>Background</h4>
+                <p>Developed an interest in technology and problem-solving, which led me to choose a career path in software development.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <!-- <div class="section-label">02 / Skills</div> -->
+      <h2 class="section-title">My<span>  Skills</span> </h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-icon"></div>
+          <h3>HTML</h3>
+          <p>I have strong knowledge of HTML5 and use it to build well-structured, semantic, and accessible web pages. I focus on writing clean and organized markup to improve readability and maintainability.</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:80%"></div></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"></div>
+          <h3>CSS</h3>
+          <p>I have strong knowledge of CSS3 and use it to design visually appealing and responsive web interfaces. I focus on creating clean, modern layouts with attention to detail and user experience.</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:80%"></div></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"></div>
+          <h3>Bootstrap</h3>
+          <p>I have good knowledge of Bootstrap and use it to build responsive and mobile-first web interfaces quickly and efficiently. I focus on creating clean layouts with consistent design.</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:75%"></div></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🗄️</div>
+          <h3>MySQL</h3>
+          <p>Relational DB design, CRUD operations, mysql-connector-python</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:70%"></div></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">☁️</div>
+          <h3>Python</h3>
+          <p>I have strong knowledge of Python and use it to develop efficient, scalable, and maintainable applications. I focus on writing clean, readable code following best practices.</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:45%"></div></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🌐</div>
+          <h3>Flask</h3>
+          <p>RESTful APIs, server-side rendering, blueprints, Flask-CORS</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:65%"></div></div>
+        </div>
+        <!-- <div class="skill-card">
+          <div class="skill-icon">🤖</div>
+          <h3>Automation &amp; Testing</h3>
+          <p>Selenium, BeautifulSoup, requests — web scraping &amp; test automation</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:55%"></div></div>
+        </div> -->
+      </div>
+      <div class="tools-row">
+        <span class="tool-chip">VS Code</span>
+        <span  class="tool-chip">Excel</span>
+         <span  class="tool-chip">Pychram</span>
+        <span class="tool-chip">GitHub</span>
+        <span class="tool-chip">MySQL Workbench</span>
+        <span class="tool-chip">Gunicorn</span>
+        <!-- <span class="tool-chip">Postman</span> -->
+        <span class="tool-chip">pip / venv</span>
+        <!-- <span class="tool-chip">Linux CLI</span> -->
+        <!-- <span class="tool-chip">Selenium</span> -->
+      </div>
+    </div>
+  </section>
+  <!---Education-->
+  <section class="about" id="Eductaion">
+    <div class="container">
+      <!-- <div class="section-label">01 / About</div> -->
+      <div class="about-grid">
+        <div class="about-left">
+          <h2 class="section-title">Edu<em>cation</em></h2>
+            <!-- <span class="tag">Problem Solver</span>
+            <span class="tag">Fast Learner</span>
+            <span class="tag">Project-Driven</span>
+            <span class="tag">Detail Oriented</span> -->
+          </div>
+        </div>
+        <div class="about-right">
+          <div class="timelines">
+            <div class="tl-items">
+              <div class="tl-dots"></div>
+              <div class="tl-contents">
+                <span class="tl-years">2020 - 2024</span>
+                <h4>Bachelor’s Degree in Information Technology</h4>
+                <p>Focused on core subjects like programming, data structures, and software development
+Actively participated in academic projects and technical learning
+Developed strong problem-solving and analytical skills  </p>
+              </div>
+            </div>
+            <div class="tl-items">
+              <div class="tl-dots"></div>
+              <div class="tl-contents">
+                <span class="tl-years">2020</span>
+                <h4>Higher Secondary Education 12th</h4>
+                <p>Studied Mathematics, Computer Science, and Science subjects
+Built a strong foundation in logical thinking and basics of programming</p>
+              </div>
+            </div>
+            <div class="tl-items">
+              <div class="tl-dots"></div>
+              <div class="tl-contents">
+                <span class="tl-year">2018</span>
+                <h4>Secondary Education</h4>
+                <p>Developed interest in technology and computer science</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- PROJECTS -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <!-- <div class="section-label">03 / Projects</div> -->
+      <h2 class="section-title-p">What I've  <span>  Built</span></h2>
+      <div class="projects-grid">
+
+        <div class="project-card featured">
+          <div class="project-meta">
+            <span class="project-num">01</span>
+            <div class="project-links">
+              <span class="project-tag">HTML</span>
+              <span class="project-tag">CSS</span>
+               <span class="project-tag">Flask</span>
+                <span class="project-tag">MySQL</span>
+            </div>
+          </div>
+          <h3>Online Blood Bank Management System</h3>
+          <p>The Online Blood Bank Management System is a web-based application developed to manage and streamline blood donation and request processes efficiently. This system helps donors, patients, and hospitals connect easily and access blood availability in real time.</p>
+          <div class="project-tech">Python · Flask · MySQL · HTML/CSS/JS · REST API</div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-meta">
+            <span class="project-num">02</span>
+            <div class="project-links">
+              <span class="project-tag">Flask</span>
+              <span class="project-tag">MySQL</span>
+            </div>
+          </div>
+          <h3>PlantDisease Classifivation using ML and DL</h3>
+          <p>The Plant Disease Classification System is an intelligent application designed to detect and classify plant diseases from leaf images using Machine Learning (ML) and Deep Learning (DL) techniques. This system helps farmers and agriculturists identify diseases early and take appropriate actions to improve crop yield.</p>
+          <div class="project-tech">Python · Flask · MySQL · </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-meta">
+            <span class="project-num">03</span>
+            <div class="project-links">
+              <!-- <span class="project-tag">Flask</span> -->
+              <!-- <span class="project-tag">MySQL</span> -->
+            </div>
+          </div>
+          <h3>Portfolio Website Personal </h3>
+          <p>I build responsive websites and intelligent applications using modern technologies. I’m passionate about solving real-world problems and continuously improving my skills.</p>
+          <div class="project-tech">HTML,CSS, Bootstrap, Javascript</div>
+        </div>
+
+        <!-- <div class="project-card">
+          <div class="project-meta">
+            <span class="project-num">04</span>
+            <div class="project-links">
+              <span class="project-tag">Flask</span>
+              <span class="project-tag">MySQL</span>
+            </div>
+          </div>
+          <h3>MDM System</h3>
+          <p>Mobile Device Management system for tracking and managing device inventory, assignments, and status updates across an organization.</p>
+          <div class="project-tech">Python · Flask · MySQL · REST API</div>
+        </div> -->
+
+        <!-- <div class="project-card">
+          <div class="project-meta">
+            <span class="project-num">05</span>
+            <div class="project-links">
+              <span class="project-tag">Scraping</span>
+              <span class="project-tag">API</span>
+            </div>
+          </div>
+          <h3>Sports Scores Scraper</h3>
+          <p>Real-time sports data aggregator using the ESPN API. Fetches live scores, standings, and match stats with BeautifulSoup parsing and requests.</p>
+          <div class="project-tech">Python · requests · BeautifulSoup · ESPN API</div>
+        </div> -->
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ROADMAP -->
+  <!-- <section class="roadmap">
+    <div class="container">
+      <div class="section-label">04 / Career Path</div>
+      <h2 class="section-title">Where I'm Headed</h2>
+      <div class="roadmap-track">
+        <div class="rm-step active">
+          <div class="rm-icon">⚡</div>
+          <h4>Now</h4>
+          <p>Python Automation Testing</p>
+        </div>
+        <div class="rm-arrow">→</div>
+        <div class="rm-step">
+          <div class="rm-icon">☁️</div>
+          <h4>Next</h4>
+          <p>AWS Cloud Support Engineer</p>
+        </div>
+        <div class="rm-arrow">→</div>
+        <div class="rm-step">
+          <div class="rm-icon">🧠</div>
+          <h4>Future</h4>
+          <p>Machine Learning Engineer</p>
+        </div>
+      </div>
+    </div>
+  </section> -->
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <!-- <div class="section-label">05 / Contact</div> -->
+      <div class="contact-inner">
+        <div class="contact-left">
+          <h2 class="section-title">Let's build<br/><em>something together</em></h2>
+          <p>I'm actively looking for opportunities in Python development, automation testing, or cloud support. Open to full-time roles, internships, or freelance projects.</p>
+          <div class="contact-links">
+            <a href="mailto:mhariharan2233@gmail.com" class="contact-item">
+              <span class="ci-icon">✉</span>
+              <span>mhariharan2233@gmail.com</span>
+            </a>
+            <a href="https://github.com/Codeenginee" target="_blank" class="contact-item">
+              <span class="ci-icon">⌥</span>
+              <span>github.com/Codeenginee</span>
+            </a>
+            <a href="https://www.linkedin.com/in/mhariharan2233" target="_blank" class="contact-item">
+              <span class="ci-icon">in</span>
+              <span>linkedin.com/in/Hariharan</span>
+            </a>
+            <a href="https://www.naukri.com/mnjuser/profile" target="_blank" class="contact-item">
+              <span class="ci-icon">⌥</span>
+              <span>Naukri.com</span>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="4" placeholder="Tell me about the opportunity..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary full">Send Message</button>
+          <div class="form-success" id="formSuccess">✓ Message sent! I'll get back to you soon.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-logo">Hariharan<span class="accent">.</span></span>
+        <span class="footer-copy">© 2026 · Python Developer</span>
+        <span class="footer-made">Made with 🐍</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,4 +1,4 @@
-# Chintu — Portfolio Website
+ Portfolio Website
 
 A professional portfolio website for a Python Developer.
 
